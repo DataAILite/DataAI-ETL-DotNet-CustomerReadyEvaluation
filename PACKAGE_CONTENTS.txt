@@ -1,0 +1,16 @@
+Archive path	Uncompressed bytes
+DataAI_ETL_DotNet_Evaluation/COMMERCIAL_LICENSE_TEMPLATE.md	33599
+DataAI_ETL_DotNet_Evaluation/docs/FUNCTION_CATALOG.md	13688
+DataAI_ETL_DotNet_Evaluation/docs/INSTALLATION_AND_USAGE.md	2081
+DataAI_ETL_DotNet_Evaluation/docs/PRODUCT_GUIDE.md	3207
+DataAI_ETL_DotNet_Evaluation/install/Yanbor.DataAI.Etl.Spark.0.1.0-evaluation.1.nupkg	30161
+DataAI_ETL_DotNet_Evaluation/install/Yanbor.DataAI.Etl.Spark.Runtime.0.1.0-evaluation.1.nupkg	2225836
+DataAI_ETL_DotNet_Evaluation/LICENSE.md	7910
+DataAI_ETL_DotNet_Evaluation/manifest.json	640
+DataAI_ETL_DotNet_Evaluation/nuget-smoke-test/DataAINuGetSmokeTest.csproj	365
+DataAI_ETL_DotNet_Evaluation/nuget-smoke-test/Program.cs	1871
+DataAI_ETL_DotNet_Evaluation/nuget-smoke-test/README.md	1038
+DataAI_ETL_DotNet_Evaluation/nuget-smoke-test/run-nuget-smoke-test.ps1	1405
+DataAI_ETL_DotNet_Evaluation/PACKAGE_CONTENTS.sha256	1369
+DataAI_ETL_DotNet_Evaluation/README.md	835
+DataAI_ETL_DotNet_Evaluation/THIRD_PARTY_NOTICES.md	1026

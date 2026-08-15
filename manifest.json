@@ -1,0 +1,19 @@
+{
+    "provider":  "Yanbor LLC",
+    "product":  ".NET pipelines",
+    "repository":  "DataAILite/DataAI-ETL-DotNet-CustomerReadyEvaluation",
+    "visibility":  "public",
+    "status":  "customer-ready-evaluation",
+    "evaluationLimit":  "less than 32 consecutive calendar days",
+    "productionAuthorized":  false,
+    "package":  "DataAI_ETL_DotNet_Evaluation.zip",
+    "size":  2284954,
+    "sha256":  "98d6705372546430ad355e51682c3300373a703d8a7fb66ae55f5a251ec64f66",
+    "entries":  15,
+    "runtimeBaseline":  {
+                            "java":  "17",
+                            "spark":  "3.5.0",
+                            "scalaBinary":  "2.12"
+                        },
+    "sourceCatalog":  "https://oureports.net/OUReports/DataAIETLmarkets.html"
+}
